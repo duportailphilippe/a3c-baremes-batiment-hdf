@@ -24,7 +24,8 @@
       "https://echanges.dila.gouv.fr/OPENDATA/KALI/KALI_20261208-215442.tar.gz",
       "https://echanges.dila.gouv.fr/OPENDATA/KALI/KALI_20261209-215857.tar.gz",
       "https://echanges.dila.gouv.fr/OPENDATA/KALI/KALI_20261210-221953.tar.gz",
-      "https://echanges.dila.gouv.fr/OPENDATA/KALI/KALI_20261211-214211.tar.gz"
+      "https://echanges.dila.gouv.fr/OPENDATA/KALI/KALI_20261211-214211.tar.gz",
+      "https://echanges.dila.gouv.fr/OPENDATA/KALI/KALI_20261214-215912.tar.gz"
     ],
     "JORFSIMPLE": [
       "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261108-210452.tar.gz",
@@ -95,7 +96,9 @@
       "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261212-004531.tar.gz",
       "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261212-211306.tar.gz",
       "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261213-013704.tar.gz",
-      "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261213-212749.tar.gz"
+      "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261213-212749.tar.gz",
+      "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261214-215912.tar.gz",
+      "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261215-004448.tar.gz"
     ],
     "BOCC": [
       "https://echanges.dila.gouv.fr/OPENDATA/BOCC/FluxAnneeCourante/CCO20260032.complet.taz",
@@ -113,8 +116,9 @@
       "https://echanges.dila.gouv.fr/OPENDATA/BOCC/FluxAnneeCourante/CCO20260040.complet.taz",
       "https://echanges.dila.gouv.fr/OPENDATA/BOCC/FluxAnneeCourante/CCO20260041.complet.taz",
       "https://echanges.dila.gouv.fr/OPENDATA/BOCC/FluxAnneeCourante/CCO20260042.complet.taz",
-      "https://echanges.dila.gouv.fr/OPENDATA/BOCC/FluxAnneeCourante/CCO20260044.complet.taz"
+      "https://echanges.dila.gouv.fr/OPENDATA/BOCC/FluxAnneeCourante/CCO20260044.complet.taz",
+      "https://echanges.dila.gouv.fr/OPENDATA/BOCC/FluxAnneeCourante/CCO20260043.complet.taz"
     ]
   },
-  "derniere_date_jorf": "2026-12-13"
+  "derniere_date_jorf": "2026-12-15"
 }
