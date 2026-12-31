@@ -34,7 +34,8 @@
       "https://echanges.dila.gouv.fr/OPENDATA/KALI/KALI_20261222-213619.tar.gz",
       "https://echanges.dila.gouv.fr/OPENDATA/KALI/KALI_20261223-220122.tar.gz",
       "https://echanges.dila.gouv.fr/OPENDATA/KALI/KALI_20261228-223934.tar.gz",
-      "https://echanges.dila.gouv.fr/OPENDATA/KALI/KALI_20261229-221310.tar.gz"
+      "https://echanges.dila.gouv.fr/OPENDATA/KALI/KALI_20261229-221310.tar.gz",
+      "https://echanges.dila.gouv.fr/OPENDATA/KALI/KALI_20261230-225947.tar.gz"
     ],
     "JORFSIMPLE": [
       "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261108-210452.tar.gz",
@@ -134,7 +135,9 @@
       "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261228-223934.tar.gz",
       "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261229-010411.tar.gz",
       "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261229-221310.tar.gz",
-      "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261230-032301.tar.gz"
+      "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261230-032301.tar.gz",
+      "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261230-225947.tar.gz",
+      "https://echanges.dila.gouv.fr/OPENDATA/JORFSIMPLE/JORFSIMPLE_20261231-051558.tar.gz"
     ],
     "BOCC": [
       "https://echanges.dila.gouv.fr/OPENDATA/BOCC/FluxAnneeCourante/CCO20260032.complet.taz",
@@ -156,5 +159,5 @@
       "https://echanges.dila.gouv.fr/OPENDATA/BOCC/FluxAnneeCourante/CCO20260043.complet.taz"
     ]
   },
-  "derniere_date_jorf": "2026-12-30"
+  "derniere_date_jorf": "2026-12-31"
 }
